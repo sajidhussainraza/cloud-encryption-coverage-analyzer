@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-encryption-coverage-analyzer"
+version = "1.0.0"
+description = "Measure encryption at rest, in transit and key hygiene"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sajid Hussain Raza", email = "info@cyberlegends.org"}]
+requires-python = ">=3.9"
+keywords = ["cloud-security", "encryption", "kms", "tls", "data-protection", "python"]
+
+[project.scripts]
+cloud-encryption-coverage-analyzer = "cloud_encryption_coverage_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
