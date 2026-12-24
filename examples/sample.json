@@ -1,0 +1,20 @@
+[
+  {
+    "id": "db-prod",
+    "at_rest": true,
+    "in_transit": true,
+    "customer_managed_key": true,
+    "key_rotation_days": 90,
+    "algorithm": "AES-256",
+    "tls_version": "TLS1.3"
+  },
+  {
+    "id": "db-legacy",
+    "at_rest": false,
+    "in_transit": false,
+    "customer_managed_key": false,
+    "key_rotation_days": 900,
+    "algorithm": "DES",
+    "tls_version": "TLS1.0"
+  }
+]
